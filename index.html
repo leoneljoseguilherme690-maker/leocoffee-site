@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Leo Coffee</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;500;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <header class="header">
+        <section>
+            <a href="#" class="logo">
+                <img src="./img/logo.jpg" alt="Leo Coffee">
+            </a>
+            <nav class="navbar">
+                <a href="#home">Home</a>
+                <a href="#about">Sobre</a>
+                <a href="#menu">Menu</a>
+                <a href="#review">Clientes</a>
+                <a href="#address">Endereço</a>
+            </nav>
+        </section>
+    </header>
+
+
+    <div class="home-container">
+        <section id="home">
+            <div class="content">
+                <h3>CODE COM O MELHOR CAFÉ DA REGIÃO</h3>
+                <p>No Leo Coffee você encontra cafés especiais preparados com grãos selecionados e muito carinho.</p>
+                <a href="#menu" class="btn">Ver Menu</a>
+            </div>
+        </section>
+    </div>
+
+
+    <section class="about" id="about">
+        <h2 class="title">Sobre <span>Nós</span></h2>
+        <div class="row">
+            <div class="container-image">
+                <img src="./img/about-img.jpg" alt="">
+            </div>
+            <div class="content">
+                <h3>O que faz nosso café especial</h3>
+                <p>Utilizamos grãos selecionados e métodos especiais de preparo para garantir sabor e aroma únicos.</p>
+                <a href="#" class="btn">Saiba Mais</a>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="menu" id="menu">
+
+        <h2 class="title">Nosso <span>Menu</span></h2>
+
+        <div class="box-container">
+
+            <div class="box">
+                <img src="./img/menu-1.jpg" alt="Café Coado">
+                <h3>Café Coado</h3>
+                <div class="price">Mts 900 <span>Mts 1200</span></div>
+                <a href="#" class="btn" onclick="orderCoffee('Café Coado')">Pedir no WhatsApp</a>
+            </div>
+
+            <div class="box">
+                <img src="./img/menu-2.jpg" alt="Cappuccino">
+                <h3>Cappuccino</h3>
+                <div class="price">Mts 720 <span>Mts 1440</span></div>
+                <a href="#" class="btn" onclick="orderCoffee('Cappuccino')">Pedir no WhatsApp</a>
+            </div>
+
+            <div class="box">
+                <img src="./img/menu-3.jpg" alt="Café Espresso">
+                <h3>Café Espresso</h3>
+                <div class="price">Mts 1150 <span>Mts 1530</span></div>
+                <a href="#" class="btn" onclick="orderCoffee('Café Espresso')">Pedir no WhatsApp</a>
+            </div>
+
+            <div class="box">
+                <img src="./img/menu-4.jpg" alt="Café Americano">
+                <h3>Café Americano</h3>
+                <div class="price">Mts 660 <span>Mts 1320</span></div>
+                <a href="#" class="btn" onclick="orderCoffee('Café Americano')">Pedir no WhatsApp</a>
+            </div>
+
+            <div class="box">
+                <img src="./img/menu-5.jpg" alt="Café Macchiato">
+                <h3>Café Macchiato</h3>
+                <div class="price">Mts 660 <span>Mts 1320</span></div>
+                <a href="#" class="btn" onclick="orderCoffee('Café Macchiato')">Pedir no WhatsApp</a>
+            </div>
+
+            <div class="box">
+                <img src="./img/menu-6.jpg" alt="Café Filtrado">
+                <h3>Café Filtrado</h3>
+                <div class="price">Mts 660 <span>Mts 1320</span></div>
+                <a href="#" class="btn" onclick="orderCoffee('Café Filtrado')">Pedir no WhatsApp</a>
+            </div>
+
+            <div class="box">
+                <img src="./img/menu-7.jpg" alt="Mocha">
+                <h3>Mocha</h3>
+                <div class="price">Mts 800 <span>Mts 1000</span></div>
+                <a href="#" class="btn" onclick="orderCoffee('Mocha')">Pedir no WhatsApp</a>
+            </div>
+
+            <div class="box">
+                <img src="./img/menu-8.jpg" alt="Latte">
+                <h3>Latte</h3>
+                <div class="price">Mts 900 <span>Mts 1200</span></div>
+                <a href="#" class="btn" onclick="orderCoffee('Latte')">Pedir no WhatsApp</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="review" id="review">
+        <h2 class="title">Nossos <span>Clientes</span></h2>
+        <div class="box-container">
+            <div class="box">
+                <p>O melhor café da cidade! Ambiente agradável e atendimento excelente.</p>
+                <img src="./img/pic-1.jpg" alt="Cliente 1">
+                <h3>João Laisse</h3>
+            </div>
+            <div class="box">
+                <p>Sempre venho estudar aqui. Café incrível!</p>
+                <img src="./img/pic-2.jpg" alt="Cliente 2">
+                <h3>Leonel Guilherme</h3>
+            </div>
+            <div class="box">
+                <p>Lugar perfeito para relaxar e tomar um bom café.</p>
+                <img src="./img/pic-3.jpg" alt="Cliente 3">
+                <h3>Joaquim Mavale</h3>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="address" id="address">
+        <h2 class="title">Nosso <span>Endereço</span></h2>
+        <iframe src="https://www.google.com/maps?q=maputo&output=embed" width="100%" height="450" style="border:0;">
+        </iframe>
+    </section>
+
+
+    <footer class="footer">
+        <div class="share">
+            <a href="https://wa.me/258870400318" target="_blank">
+                <img src="https://img.icons8.com/color/48/whatsapp--v1.png" alt="WhatsApp" />
+            </a>
+            <a href="mailto:leocoffee@gmail.com">
+                <img src="https://img.icons8.com/color/48/gmail-new.png" alt="Email" />
+            </a>
+            <a href="https://instagram.com/leocoffee" target="_blank">
+                <img src="https://img.icons8.com/color/48/instagram-new.png" alt="Instagram" />
+            </a>
+            <a href="https://facebook.com/leocoffee" target="_blank">
+                <img src="https://img.icons8.com/color/48/facebook-new.png" alt="Facebook" />
+            </a>
+            <a href="https://twitter.com/leocoffee" target="_blank">
+                <img src="https://img.icons8.com/ios-filled/50/ffffff/twitterx.png" alt="Twitter" />
+            </a>
+        </div>
+        <p style="color:white;margin-top:20px">© 2026 Leo Coffee - Todos os direitos reservados</p>
+    </footer>
+
+
+    <a href="https://wa.me/258870400318?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20os%20cafés%20do%20Leo%20Coffee"
+        class="whatsapp-button" target="_blank">
+        <img src="https://img.icons8.com/color/48/whatsapp--v1.png" alt="WhatsApp" />
+    </a>
+
+    <script>
+        function orderCoffee(coffee) {
+            let number = "258870400318";
+            let message = "Olá, gostaria de pedir um " + coffee + " do Leo Coffee ☕";
+            let url = "https://wa.me/" + number + "?text=" + encodeURIComponent(message);
+            window.open(url, "_blank");
+        }
+    </script>
+
+    <script>
+        const WhatsAppNumber = "+258870400318";
+        function orderCoffee(coffeeName) {
+            const message = `ola, quero pedir um(a) ${coffeeName} do Leo Coffee.`;
+            const url = `https://wa.me/${whatsappNumber.replace(/\D/g, '')}?text=${encodeURIComponent(message)}`;
+            window.open(url, "_blank");
+        }
+    </script>
+
+</body>
+
+</html>
